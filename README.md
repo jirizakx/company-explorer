@@ -2,6 +2,8 @@
 
 A visually rich web application for searching and exploring Czech companies using public data from the ARES government registry (v3 API) and supplementary scraping from kurzy.cz.
 
+# Video Showcase:
+https://www.loom.com/share/1dee14190278458bb2846a21efdea53a
 ---
 
 ## Project Overview
