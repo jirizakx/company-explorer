@@ -4,6 +4,10 @@ A visually rich web application for searching and exploring Czech companies usin
 
 # Video Showcase:
 https://www.loom.com/share/1dee14190278458bb2846a21efdea53a
+
+# Deployed app link:
+https://company-explorer-67094994007.europe-west1.run.app
+
 ---
 
 ## Project Overview
